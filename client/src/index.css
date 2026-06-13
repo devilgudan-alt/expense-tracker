@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-primary: #1f108e;
+  --color-primary-container: #3730a3;
+  --color-on-primary: #ffffff;
+  --color-secondary: #006c49;
+  --color-surface: #f8f9ff;
+  --color-surface-container: #e5eeff;
+  --color-surface-container-low: #eff4ff;
+  --color-on-surface: #0b1c30;
+  --color-on-surface-variant: #464553;
+  --color-outline: #777584;
+  --color-outline-variant: #c8c4d5;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-white: #ffffff;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

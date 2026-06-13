@@ -1,0 +1,57 @@
+.wrapper {
+  width: 100%;
+}
+
+.empty {
+  color: var(--color-on-surface-variant);
+  font-size: 15px;
+}
+
+.tooltip {
+  background: white;
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+}
+
+.tooltipTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.tooltipValue {
+  font-size: 14px;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.legendName {
+  flex: 1;
+  font-size: 14px;
+}
+
+.legendValue {
+  font-size: 14px;
+  font-weight: 600;
+}
